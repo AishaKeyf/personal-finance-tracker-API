@@ -11,6 +11,9 @@ const options = {
         servers: [
             {
                 url: 'http://localhost:4000'
+            },
+            {
+                url: 'personal-finance-tracker-api-production.up.railway.app'
             }
         ],
         components: {
